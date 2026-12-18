@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hello world, I'm HornedMysticPorpoise 🌊
 
-<!--
-**HornedMysticPorpoise/HornedMysticPorpoise** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Build engineer · Rust & Linux
 
-Here are some ideas to get you started:
+**Off the clock:** I once fixed a bug by deleting code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Beyond code:** Loves podcasts and comics. Will happily debate editor themes.
+
+**Toolbox:** `OCaml` · `Elixir` · `JavaScript & Node.js` · `HTML & CSS` · `Swift & iOS`
+
+**Right now:** Learning Perl and Zig; Exploring clean code.
+
+**About me:** Build engineer · Rust & Linux.
+
+Thanks for reading — feel free to look around.
